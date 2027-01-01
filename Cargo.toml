@@ -1,0 +1,14 @@
+[package]
+name = "project-x"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MPL-2.0"
+publish = false
+
+[dependencies]
+euclid = "0.22"
+rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs"] }
+servo = { git = "https://github.com/developmean/servo", rev = "d3c09dcb1e33f1106af961a2bb2e9db953b1edf8", features = ["no-wgl"] }
+url = "2.5"
+winit = "0.30.13"
